@@ -1,0 +1,53 @@
+.all-products-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 3.2rem 0 2.4rem;
+  border-bottom: 1.5px solid var(--color-ink);
+  margin-bottom: 2.4rem;
+}
+
+.pagination {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 2rem;
+  padding: 3rem 0 6rem;
+}
+
+.pagination button {
+  font-family: var(--font-mono);
+  font-size: 1.3rem;
+  padding: 0.8rem 1.8rem;
+  border: 1.5px solid var(--color-ink);
+  border-radius: 6px;
+  background-color: var(--color-surface);
+  color: var(--color-ink);
+  cursor: pointer;
+  transition:
+    background-color 0.15s ease,
+    color 0.15s ease;
+}
+
+.pagination button:hover:not(:disabled) {
+  background-color: var(--color-ink);
+  color: var(--color-surface);
+}
+
+.pagination button:disabled {
+  opacity: 0.35;
+  cursor: not-allowed;
+}
+
+.pagination-current {
+  font-family: var(--font-mono);
+  font-size: 1.3rem;
+  color: var(--color-muted);
+}
+.no-products-msg {
+  grid-column: 1 / -1;
+  text-align: center;
+  font-family: var(--font-mono);
+  color: var(--color-muted);
+  padding: 4rem 0;
+}
