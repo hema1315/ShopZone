@@ -33,7 +33,7 @@ export default function Wishlist() {
 
       <div className="products-grid">
         {loading ? (
-          Array.from({ length: 5 }).map((_, index) => (
+          Array.from({ length: 4 }).map((_, index) => (
             <div key={index} className="product-card skeleton-card">
               <div className="skeleton skeleton-image" />
               <div className="product-meta">

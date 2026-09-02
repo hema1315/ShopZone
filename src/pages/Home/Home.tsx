@@ -14,7 +14,7 @@ export default function Home() {
       try {
         const res = await fetch(url);
         const data = await res.json();
-        setProducts(data.data.slice(5, 20));
+        setProducts(data.data.slice(5, 21));
       } catch (err) {
         console.error("Error fetching products:", err);
       } finally {

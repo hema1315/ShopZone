@@ -75,7 +75,7 @@ export default function ProductDetails() {
   const [wishlistLoading, setWishlistLoading] = useState(false);
 
   const [reviewText, setReviewText] = useState("");
-  const [reviewRating, setReviewRating] = useState(5);
+  const [reviewRating, setReviewRating] = useState(4);
   const [submittingReview, setSubmittingReview] = useState(false);
   const [deletingReviewId, setDeletingReviewId] = useState<string | null>(null);
 
@@ -135,7 +135,7 @@ export default function ProductDetails() {
         );
         const data: RelatedApiResponse = await res.json();
         const filtered = data.data.filter((p) => p._id !== product._id);
-        setRelatedProducts(filtered.slice(0, 5));
+        setRelatedProducts(filtered.slice(0, 4));
       } catch (err) {
         console.error("Error fetching related products:", err);
       } finally {
@@ -556,7 +556,7 @@ export default function ProductDetails() {
 
         <div className="products-grid">
           {relatedLoading
-            ? Array.from({ length: 6 }).map((_, index) => (
+            ? Array.from({ length: 4 }).map((_, index) => (
                 <div key={index} className="product-card skeleton-card">
                   <div className="skeleton skeleton-image" />
                   <div className="product-meta">
